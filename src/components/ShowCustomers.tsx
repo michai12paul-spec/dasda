@@ -40,7 +40,6 @@ const ShowCustomers = () => {
           )
         })
         :
-
         <p>No Customers Found.</p>}
     </>
   )
